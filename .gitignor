@@ -1,0 +1,19 @@
+# Node.js (cho Frontend)
+node_modules/
+npm-debug.log
+.DS_Store
+dist/
+.env.local
+.env.*.local
+.vite/
+*.local
+
+# Java/Maven (cho Backend)
+target/
+.mvn/
+*.iml
+.idea/
+*.log
+
+# Bỏ qua thư mục docs trong branch code
+EduTrack docs/
